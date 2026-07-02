@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Word Frequency Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 AI Word Frequency Analyzer</h1>
+            <p class="subtitle">Analyze word frequency with AI-powered suggestions</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Input Section -->
+            <div class="input-section">
+                <div class="form-group">
+                    <label for="sentence">Enter Your Sentence:</label>
+                    <textarea 
+                        id="sentence" 
+                        placeholder="Type or paste your sentence here..."
+                        rows="5"
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="targetWord">Word to Analyze:</label>
+                    <input 
+                        type="text" 
+                        id="targetWord" 
+                        placeholder="Enter the word you want to analyze"
+                    >
+                </div>
+
+                <div class="api-key-section">
+                    <label for="apiKey">Google AI API Key (Optional for AI features):</label>
+                    <input 
+                        type="password" 
+                        id="apiKey" 
+                        placeholder="Enter your Google AI API key"
+                    >
+                    <small>Get a free API key at <a href="https://aistudio.google.com/app/apikey" target="_blank">Google AI Studio</a></small>
+                </div>
+
+                <div class="button-group">
+                    <button id="analyzeBtn" class="btn btn-primary">Analyze Frequency</button>
+                    <button id="grammarBtn" class="btn btn-secondary">Check Grammar</button>
+                    <button id="suggestBtn" class="btn btn-secondary">Get Word Suggestions</button>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section">
+                <div class="result-card" id="frequencyResult">
+                    <h3>📊 Frequency Analysis</h3>
+                    <div id="frequencyContent" class="result-content">
+                        <p class="placeholder">Results will appear here...</p>
+                    </div>
+                </div>
+
+                <div class="result-card" id="grammarResult">
+                    <h3>✅ Grammar Check</h3>
+                    <div id="grammarContent" class="result-content">
+                        <p class="placeholder">Grammar analysis will appear here...</p>
+                    </div>
+                </div>
+
+                <div class="result-card" id="suggestionsResult">
+                    <h3>💡 Word Suggestions</h3>
+                    <div id="suggestionsContent" class="result-content">
+                        <p class="placeholder">Alternative word suggestions will appear here...</p>
+                    </div>
+                </div>
+
+                <div class="result-card" id="wordCloudResult">
+                    <h3>📈 All Words Frequency</h3>
+                    <div id="wordCloudContent" class="result-content">
+                        <p class="placeholder">Word frequency distribution will appear here...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Powered by Google Gemini AI | Built with HTML, CSS & JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
