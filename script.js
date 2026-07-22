@@ -13,7 +13,7 @@ const wordCloudContent = document.getElementById('wordCloudContent');
 
 // Google Gemini API Configuration
 // Using gemini-1.5-flash (free tier, fast responses)
-const GEMINI_API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent';
+const GEMINI_API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent';
 
 // Utility function to get API key
 function getApiKey() {
@@ -148,7 +148,7 @@ async function checkGrammar() {
 
     try {
         const prompt = `Analyze this sentence for grammar mistakes and provide corrections. If there are mistakes, explain them clearly. If the sentence is correct, say so. Sentence: "${sentence}"`;
-        
+        console.log(prompt);
         const response = await fetch(`${GEMINI_API_URL}?key=${apiKey}`, {
             method: 'POST',
             headers: {
